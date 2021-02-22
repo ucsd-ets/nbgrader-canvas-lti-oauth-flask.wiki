@@ -4,7 +4,7 @@
 
 Where all the application code lives
 
-Besides `__init__.py` & `utils.py`, all other files within this directory are various app routes, (e.g. /xml, /launch).
+All other files besides `__init__.py`, `utils.py`, and `config.py`, within this directory are various app routes, (e.g. /xml, /launch).
 
 Place your `settings.py` file within this directory. See `settings.py.template` for an example and read through the `README.md` for more info
 
@@ -18,3 +18,6 @@ Place your `settings.py` file within this directory. See `settings.py.template` 
 
 Utility functions go here, like decorators for validating users
 
+### config.py
+
+Stored settings for flask

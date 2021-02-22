@@ -6,6 +6,8 @@ Where all the application code lives
 
 Besides `__init__.py` & `utils.py`, all other files within this directory are various routes.
 
+Place your `settings.py` file within this directory. See `settings.py.template` for an example and read through the `README.md` for more info
+
 ### __init__.py
 
 - Initialize the flask application

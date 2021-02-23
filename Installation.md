@@ -21,8 +21,10 @@ DATABASE_URIS = {
 }
 ```
 
-4. Within a terminal, run the command `docker-compose up --build`. This will start up a postgres & flask docker containers. 
-5. Access the application by navigating to localhost:5000 in your browser
+4. Set `oauth2_uri` to `http://localhost:5000`
+5. Set `oauth2_id` and `oauth2_key` to match what's in canvas for this course
+6. Within a terminal, run the command `docker-compose up --build`. This will start up a postgres & flask docker containers. 
+7. Access the application by navigating to localhost:5000 in your browser
 
 ## SSHing to docker containers
 

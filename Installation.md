@@ -10,7 +10,7 @@ Make sure you have the following software installed onto your machine:
 
 1. Download the git repository using `git clone https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask.git`
 2. Create a settings.py file based off the settings.py.template file at the root of this project
-3. Modify the `DATABASE_URIS` variable to point to the local postgres container. Follow the example below
+3. Modify the `DATABASE_URIS` variable to point to the local postgres container. Follow the example below (you'll need to modify the strings: dev, mypassword, and test if any of the settings for postgres change within the docker-compose.yaml file)
 
 ```
 DATABASE_URIS = {

@@ -9,8 +9,20 @@ Make sure you have the following software installed onto your machine:
 ## Installation
 
 1. Download the git repository using `git clone https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask.git`
-2. Within a terminal, run the command `docker-compose up --build`. This will start up a postgres & flask docker containers. 
-3. Access the application by navigating to localhost:5000 in your browser
+2. Create a settings.py file based off the settings.py.template file at the root of this project
+3. Modify the `DATABASE_URIS` variable to point to the local postgres container. Follow the example below
+
+```
+DATABASE_URIS = {
+    'DevelopmentConfig': 'postgresql://dev:mypassword@nbgrader-postgres/test',
+    'Config': 'postgresql://dev:mypassword@nbgrader-postgres/test',
+    'BaseConfig': 'postgresql://dev:mypassword@nbgrader-postgres/test',
+    'TestingConfig': 'postgresql://dev:mypassword@nbgrader-postgres/test'
+}
+```
+
+4. Within a terminal, run the command `docker-compose up --build`. This will start up a postgres & flask docker containers. 
+5. Access the application by navigating to localhost:5000 in your browser
 
 ## SSHing to docker containers
 

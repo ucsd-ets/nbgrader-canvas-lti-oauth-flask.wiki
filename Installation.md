@@ -22,7 +22,7 @@ DATABASE_URIS = {
 }
 ```
 
-4. Set `oauth2_uri` to `http://localhost:5000`
+4. Set `oauth2_uri` to `http://localhost:5000/oauthlogin`
 6. Within a terminal, run the command `docker-compose up --build` at the root of this repo. This will start up a postgres & flask docker containers. 
 7. Access the application by navigating to localhost:5000 in your browser
 

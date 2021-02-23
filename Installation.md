@@ -22,7 +22,7 @@ DATABASE_URIS = {
 ```
 
 4. Set `oauth2_uri` to `http://localhost:5000`
-5. Set `oauth2_id` and `oauth2_key` to match what's in canvas for this course
+5. Set `oauth2_id` and `oauth2_key` to match the developer key values used for the LTI
 6. Within a terminal, run the command `docker-compose up --build` at the root of this repo. This will start up a postgres & flask docker containers. 
 7. Access the application by navigating to localhost:5000 in your browser
 

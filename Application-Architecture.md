@@ -21,3 +21,15 @@ Utility functions go here, like decorators for validating users
 ### config.py
 
 Stored settings for flask
+
+## tests/
+
+All testing goes in this directory
+
+### tests/integration
+
+For testing a route using a mock client
+
+### tests/e2e
+
+For testing client/server interactions with nbgrader_to_canvas/canvas

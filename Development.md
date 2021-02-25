@@ -1,3 +1,11 @@
+# Developing locally
+
+1. Follow installing locally documentation
+2. Attach a code editor to the running web-flask instance. See https://code.visualstudio.com/docs/remote/containers for how to do this in Visual Studio Code
+3. Start modifying the code to meet requirements
+
+# Developing within the development cluster
+
 ## Open a session at its-dsmlpdev-fs01.ucsd.edu
 
 1. You can use Visual Studio Code's remote SSH function to do this, or just edit the files directly by SSHing to it `ssh <username>@its-dsmlpdev-fs01.ucsd.edu`.

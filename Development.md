@@ -2,11 +2,11 @@
 
 1. Follow (https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/wiki/Installation) "Installing locally" documentation
 2. Create a git branch for your code and check it out
-3. Attach a code editor to the running web_*_flask container. See https://code.visualstudio.com/docs/remote/containers for how to do this in Visual Studio Code
+3. Attach a code editor to the running nbgrader-canvas-lti-oauth-flask_web_1 container. See https://code.visualstudio.com/docs/remote/containers for how to do this in Visual Studio Code
 4. Create either an end-to-end (canvas/nbgrader interaction tests) or integration test (nbgrader_to_canvas app only tests) for your route, depending on what you're trying to do within tests/e2e or tests/integration, respectively. Copy boiler plate code within the respective directories to see examples on how to write tests.
 5. Define how you want your route to perform within the test
 6. Start modifying the code to create your route. See https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/wiki/Registering-a-new-route for more info on how to do this
-7. Test your code by running the command `pytest` within the web_*_flask container. To run a specific type of test, use `pytest tests/integration` or `pytest/e2e`
+7. Test your code by running the command `pytest` within the nbgrader-canvas-lti-oauth-flask_web_1 container. To run a specific type of test, use `pytest tests/integration` or `pytest/e2e`
 8. If all tests pass and your code works as expected, commit and push your git branch to the github repository. Create a pull request to master.
 
 # Developing within the development cluster

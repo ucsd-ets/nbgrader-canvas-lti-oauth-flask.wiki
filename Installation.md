@@ -24,6 +24,7 @@ export SELENIUM_OAUTH2_URI=
 export LTI_CONSUMER_KEY=
 export LTI_SHARED_SECRET=
 export SECRET_KEY=
+export DATABASE_URI=
 ```
 
 Contact **Paul Jamason** or **Wesley Uykimpang** for key values

@@ -29,8 +29,9 @@ export DATABASE_URI=
 
 Contact **Paul Jamason** or **Wesley Uykimpang** for key values
 
-3. Set the environment by running the command `source environment`
-4. Start the containers with the command `docker-compose up --build` Use the command `docker-compose up --build -d` to run containers in background and use the command `docker-compose down` to shutdown containers when done.
+3. Within the root of the project, run the command `./scripts/populate-mocks.sh <USERNAME>`. replace `<USERNAME>` with your username on its-dsmlp-fs01.ucsd.edu
+4. Set the environment by running the command `source environment`
+5. Start the containers with the command `docker-compose up --build` Use the command `docker-compose up --build -d` to run containers in background and use the command `docker-compose down` to shutdown containers when done.
 
 # Installing into development cluster
 

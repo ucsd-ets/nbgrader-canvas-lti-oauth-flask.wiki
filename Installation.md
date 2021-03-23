@@ -14,16 +14,22 @@ Make sure you have the following software installed onto your machine:
 ```
 export CANVAS_SSO_USERNAME=
 export CANVAS_SSO_PASSWORD=
+# https://ucsd.test.instructure.com or https://canvas.ucsd.edu
 export CANVAS_BASE_URL=
+# from developer keys page
 export OAUTH2_ID=
+# the key for the developer key ID above
 export OAUTH2_KEY=
+# if localhost development, http://localhost:5000/oauthlogin 
 export OAUTH2_URI=
 export SELENIUM_OAUTH2_ID=
 export SELENIUM_OAUTH2_KEY=
 export SELENIUM_OAUTH2_URI=
+# see https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask
 export LTI_CONSUMER_KEY=
 export LTI_SHARED_SECRET=
 export SECRET_KEY=
+# postgres db connection info; used instead of original repo's sqlalchemy 
 export DATABASE_URI=
 ```
 

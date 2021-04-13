@@ -38,6 +38,7 @@ Contact **Paul Jamason** or **Wesley Uykimpang** for key values
 3. Within the root of the project, run the command `./scripts/populate-mocks.sh <USERNAME>`. replace `<USERNAME>` with your username on its-dsmlp-fs01.ucsd.edu. You will need to be on the vpn.
 4. Set the environment by running the command `source environment`
 5. Start the containers with the command `docker-compose up --build` Use the command `docker-compose up --build -d` to run containers in background and use the command `docker-compose down` to shutdown containers when done.  
+6. To see log output for the flask application when running containers in the background, use `docker logs --follow nbgrader-canvas-lti-oauth-flask_web_1`
 
 Note that `docker-compose up` runs the CMD statement in Dockerfile: start-flask.sh (this waits for postgresdb to start, then starts flask).  If you make a change to other scripts, such as init-flask.sh, you'll need to do shutdown and rebuild.
 

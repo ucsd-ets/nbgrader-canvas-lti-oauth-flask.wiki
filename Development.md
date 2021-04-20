@@ -29,6 +29,9 @@
 
 1. If getting a JSONDecodeError when launching the app, with an LTINotInSession exception, enter your postgres shell and delete entries from the user table:
 `docker exec -ti nbgrader-canvas-lti-oauth-flask_postgres_1 /bin/bash`
+
 `psql --host postgres --port 5432 -U dev`
+
 `\c test`
+
 `delete * from users`

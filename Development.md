@@ -34,4 +34,4 @@
 
 `\c test`
 
-`delete * from users`
+`delete from users`

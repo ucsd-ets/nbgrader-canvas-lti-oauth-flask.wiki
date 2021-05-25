@@ -9,7 +9,7 @@ Make sure you have the following software installed onto your machine:
 ## Installation
 
 1. Download the git repository using `git clone https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask.git` and navigate to it.
-2. Create a `environment` file and fill in details listed below: 
+2. Create a `.env` file and fill in details listed below: 
 
 ```
 export CANVAS_SSO_USERNAME=
@@ -33,10 +33,10 @@ export SECRET_KEY=
 export DATABASE_URI=
 ```
 
-Contact **Paul Jamason** or **Wesley Uykimpang** for key values
+Contact **Paul Jamason** or **Wesley Uykimpang** for key values.  Make sure to include .env in your root directory .gitignore file (it should be there already).
 
 3. Within the root of the project, run the command `./scripts/populate-mocks.sh <USERNAME>`. replace `<USERNAME>` with your username on its-dsmlp-fs01.ucsd.edu. You will need to be on the vpn.
-4. Set the environment by running the command `source environment`
+4. No longer required since .env files are read automatically: (_Set the environment by running the command `source environment`_)
 5. Start the containers with the command `docker-compose up --build` Use the command `docker-compose up --build -d` to run containers in background and use the command `docker-compose down` to shutdown containers when done.  
 6. To see log output for the flask application when running containers in the background, use `docker logs --follow nbgrader-canvas-lti-oauth-flask_web_1`
 

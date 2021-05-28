@@ -9,6 +9,29 @@
 7. Test your code by running the command `pytest` within the nbgrader-canvas-lti-oauth-flask_web_1 container. To run a specific type of test, use `pytest tests/integration` or `pytest/e2e`
 8. If all tests pass and your code works as expected, commit and push your git branch to the github repository. Create a pull request to master.
 
+## Troubleshooting
+
+1. View the logs for your flask web application container:
+
+`docker logs --follow  nbgrader-canvas-lti-oauth-flask_web_1`
+
+2. Enter the flask web application container
+
+`docker exec -ti nbgrader-canvas-lti-oauth-flask_web_1 /bin/bash`
+
+3. If getting a JSONDecodeError when launching the app, with an LTINotInSession exception, enter your postgres container and shell and delete entries from the user table:
+
+`docker exec -ti nbgrader-canvas-lti-oauth-flask_postgres_1 /bin/bash`
+
+`psql --host postgres --port 5432 -U dev`
+
+`\c test`
+
+`delete from users`
+
+4. If getting an SQLAlchemy error, confirm that your assignment_match database table in the postgres db is consistent with the application code.  Another developer may have changed the tables.  Follow the first three commands in step 3 above, then `\d assignment_match` to describe the table 
+
+
 # Developing within the development cluster
 
 ## Open a session at its-dsmlpdev-fs01.ucsd.edu
@@ -24,14 +47,3 @@
 
 1. Edit the files on its-dsmlpdev-fs01 from step 2 (Open a session at its-dsmlpdev-fs01.ucsd.edu). These changes should propagate to datahub-x-dev.ucsd.edu. You'll be able to see the changes within the logs if the flask app successfully updates
 2. If the flask app doesn't update itself to incorporate your latest changes, run the command `kubectl delete pod $(kubectl get pods -n jhub | grep flask | cut -d ' ' -f1) -n jhub --force --grace-period=0` to forcibly restart it.
-
-## Troubleshooting
-
-1. If getting a JSONDecodeError when launching the app, with an LTINotInSession exception, enter your postgres shell and delete entries from the user table:
-`docker exec -ti nbgrader-canvas-lti-oauth-flask_postgres_1 /bin/bash`
-
-`psql --host postgres --port 5432 -U dev`
-
-`\c test`
-
-`delete from users`

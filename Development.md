@@ -1,3 +1,18 @@
+# Developer overview
+
+## Get new developer set up 
+1. Enroll developer in datahub, datahub-x test-nbgrader course
+2. Make developer an admin in datahub, datahub-x so they can act as grader-test-01 and see the formgrader (nbgrader UI)
+3. Enroll developer as a teacher (TODO: test as TA) in Canvas Caliper events testing in canvas.ucsd.edu and test.ucsd.instructure.com
+4. Note that prod will overwrite test the third saturday of each month
+
+## Developer resources
+1. nbgrader gradebook API for fetching grades from jupyterhub: https://nbgrader.readthedocs.io/en/stable/api/gradebook.html
+2. Canvas REST API for retrieving/inserting info in canvas.ucsd.edu: https://canvas.instructure.com/doc/api/index.html
+3. Canvas REST API python wrapper library: https://github.com/ucfopen/canvasapi/tree/master
+4. Learning Tools Interoperability (LTI) is how this application is integrated with Canvas: https://www.imsglobal.org/activity/learning-tools-interoperability
+
+
 # Developing locally
 
 1. Follow (https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/wiki/Installation) "Installing locally" documentation

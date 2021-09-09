@@ -1,7 +1,7 @@
 # Setup 
 
 ## Class Setup
-In order for the LTI to see assignments they must be put into a group titled 'Assignments'. Assignments in any other group will be ignored.
+In order for the LTI to see assignments they must be put into a group titled `Assignments`. Assignments in any other group will be ignored.
 
 ## Launching the LTI
 1. Add LTI to class as a module
@@ -16,7 +16,7 @@ In order for the LTI to see assignments they must be put into a group titled 'As
     * The max grade will be transferred from Nbgrader to the new assignment in Canvas.
 * You can choose to upload an Nbgrader assignment to another Canvas assignment in the dropdown.
     * The Canvas assignment's max score will not be changed by the upload.
-* If there is already a canvas assignment in the class that shares their name with an Nbgrader assignment, it will automatically be pre-selected. You can still choose to upload to a different assignment.
+* If there is already a canvas assignment in the class that shares their name with an Nbgrader assignment, it will automatically be selected. You can still choose to upload to a different assignment.
 
 ## Late Penalty
 

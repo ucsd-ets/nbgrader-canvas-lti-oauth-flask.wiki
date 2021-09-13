@@ -46,7 +46,7 @@
 
 4. If getting an SQLAlchemy error, confirm that your assignment_match database table in the postgres db is consistent with the application code.  Another developer may have changed the tables.  Follow the first three commands in step 3 above, then `\d assignment_match` to describe the table 
 
-5. If something internal is not working but it is not redirecting you to the error page, you can manually set the url to `/open` to see if any errors have been logged. If nothing is there then try to test that the circuit breaker is working. Keep in mind that anything wrapped with the circuit breaker will have to fail at least once to open the circuit, then another time for the fallback function to redirect the user to the error page. If the program breaks if the component fails once, then use a `try` instead if possible.
+5. If getting an internal error but it is not redirecting you to the error page, you can manually set the url to `/open` to see if any errors have been logged. If nothing is there then try to test that the circuit breaker is working. Keep in mind that anything wrapped with the circuit breaker will have to fail at least once to open the circuit, then another time for the fallback function to redirect the user to the error page. If the program breaks if the component fails once, then use a `try` instead if possible.
 
 # Developing within the development cluster
 

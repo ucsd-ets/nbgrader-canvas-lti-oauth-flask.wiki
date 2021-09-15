@@ -33,7 +33,6 @@ In order for the LTI to see assignments they must be put into a group titled `As
 ## Cancelling Upload
 * The cancel button will unlock the Nbgrader assignment to be re-assigned to another Canvas assignment.
 * This does not erase the grades in the Canvas.
-* There is currently no way to cancel an upload in progress
 
 
 # Guidelines

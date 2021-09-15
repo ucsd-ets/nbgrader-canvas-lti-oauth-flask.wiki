@@ -38,4 +38,3 @@ In order for the LTI to see assignments they must be put into a group titled `As
 # Guidelines
 
 * Stay away from having multiple Canvas assignments with the same name. Both will be listed and there is no built in way to differentiate them. 
-    * If you have to do this, then you can inspect element and check the course ID listed in the selector and compare that number with the course ID of the canvas assignment.

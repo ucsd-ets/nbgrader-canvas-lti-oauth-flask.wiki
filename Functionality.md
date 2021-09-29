@@ -27,13 +27,18 @@ In order for the LTI to see assignments they must be put into a group titled `As
 ## Upload Grades
 * Once you have made your selections for the Canvas Assignment and Late Penalty dropdowns, click the upload grades button to begin the upload.
     * Once uploaded you will be able to reselect the late penalty and reupload if needed.
-* For large classes(200+) the upload process will take a few minutes.
+* For large classes(100+) the upload process will take a few minutes.
     * Uploading multiple assignments at once will generally be faster overall, however the progress bar will likely get stuck for some time near the end.
 
 ## Cancelling Upload
 * The cancel button will unlock the Nbgrader assignment to be re-assigned to another Canvas assignment.
 * This does not erase the grades in the Canvas.
 
+## Feedback Transfer
+* Manual and automatically generated feedback on NbGrader will be transferred with the submission.
+    * If you update the feedback on NbGrader you will have to re-upload the assignment with this LTI to update the comments in Canvas.
+    * Re-uploading will remove old feedback comment, but other comments should remain untouched.
+* Feedback will be shown to the student as a downloadable attachment in the comment section for the submission.
 
 # Guidelines
 

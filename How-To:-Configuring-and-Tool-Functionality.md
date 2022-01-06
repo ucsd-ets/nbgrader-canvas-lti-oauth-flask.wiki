@@ -1,15 +1,20 @@
 # Setup 
 
+# Configuring the Tool
+For Winter 2022, please email datahub@ucsd.edu for staff to configure this LTI tool in your UC San Diego Canvas course.  We plan to enable instructors the ability to turn the LTI on for Spring 2022.
+
 ## Class Setup
 In order for the LTI to see assignments they must be put into a group titled `Assignments`. Assignments in any other group will be ignored.
 
+<!-- TODO: re-add for SP22
 ## Adding the LTI
 
 ![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Module%20Bar.png)
 
 ![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Setup%20LTI.png)
+-->
 
-# Using the LTI
+# Using the nb2canvas LTI tool
 
 ## Canvas Assignment Dropdown
 

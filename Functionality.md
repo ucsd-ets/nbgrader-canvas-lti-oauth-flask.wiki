@@ -3,10 +3,11 @@
 ## Class Setup
 In order for the LTI to see assignments they must be put into a group titled `Assignments`. Assignments in any other group will be ignored.
 
-## Launching the LTI
-1. Add LTI to class as a module
-2. Go to modules and click edit on the LTI
-3. Set LTI to open in a new tab
+## Adding the LTI
+
+![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Add%20Item.png)
+
+![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Setup%20LTI.png)
 
 # Using the LTI
 

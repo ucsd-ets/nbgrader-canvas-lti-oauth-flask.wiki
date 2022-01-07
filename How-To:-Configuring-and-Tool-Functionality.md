@@ -8,7 +8,7 @@ For Winter 2022, please email datahub@ucsd.edu for staff to configure this LTI t
 ## Class Setup
 In order for the LTI to see assignments they must be put into a group titled `Assignments`. Assignments in any other group will be ignored.
 
-<!-- TODO: re-add for SP22
+<!-- TODO: re-add for SP22; tell instructor to keep the module hidden/unpublished
 ## Adding the LTI
 
 ![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Module%20Bar.png)

@@ -23,7 +23,13 @@ In the popup, select "External Tool" from the dropdown and enter the information
 
 (TODO: publish or not?)
 
-Now the LTI tool is available as an external tool link within this module.  Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window" button.  Click that, and you should see the interface below.
+Now the LTI tool is available as an external tool link within this module.  
+
+(TODO: screenshot of authorization page?)
+
+Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window" button.  Click that button, and the first time you should see an Authorization page:
+
+
 
 (TODO: add screenshot of LTI tool)
 

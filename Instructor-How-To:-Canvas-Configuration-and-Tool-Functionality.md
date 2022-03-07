@@ -8,9 +8,12 @@ For Winter 2022, please email datahub@ucsd.edu for staff to configure this LTI t
 ## Class Setup
 In order for the LTI tool to "see" Canvas assignments, they must be put into the default "Assignments" group on the "Assignments" page of your course. Assignments in any other group, such as "Discussions" will be ignored.
 
-## Adding the LTI
+## Adding the LTI Tool to Your Course
+Go to (or create) a module in your course and click the "+" button:
 
 ![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Module%20Bar.png)
+
+In the popup, select "External Tool" from the dropdown and enter the information shown below
 
 ![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Setup%20LTI.png)
 

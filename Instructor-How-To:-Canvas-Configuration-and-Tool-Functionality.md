@@ -5,22 +5,27 @@ nb2canvas is a custom LTI tool (https://edtech.ucsd.edu/instructional-tools/inde
 # Setup and Configuring the Tool 
 For Winter 2022, please email datahub@ucsd.edu for staff to configure this LTI tool in your UC San Diego Canvas course.  We plan to enable instructors the ability to turn the LTI on for Spring 2022.
 
-<!--
 ## Class Setup
 In order for the LTI tool to "see" Canvas assignments, they must be put into the default "Assignments" group on the "Assignments" page of your course. Assignments in any other group, such as "Discussions" will be ignored.
 
 ## Adding the LTI Tool to Your Course
 
-(Instructions below require admins to add the LTI tool to the course each time.  Get approval from EdTech for a site-wide LTI so it appears in the "hidden from students" section of Course->Settings->Navigation, then update these docs, unless there is a different option.)
-
 Go to (or create) a module in your course and click the "+" button:
 
 ![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Module%20Bar.png)
 
-In the popup, select "External Tool" from the dropdown and enter the information shown below
+In the popup, select "External Tool" from the dropdown and enter the information shown below 
+
+(TODO: remove non-nb2canvas.ucsd.edu entries and add update screen shot)
 
 ![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Setup%20LTI.png)
--->
+
+(TODO: publish or not?)
+
+Now the LTI tool is available as an external tool link within this module.  Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window" button.  Click that, and you should see the interface below.
+
+(TODO: add screenshot of LTI tool)
+
 # Using the nb2canvas LTI tool
 
 ## Canvas Assignment Dropdown

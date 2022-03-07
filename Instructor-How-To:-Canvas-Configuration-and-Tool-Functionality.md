@@ -2,10 +2,11 @@
 
 nb2canvas is a custom LTI tool (https://edtech.ucsd.edu/instructional-tools/index.html) that can be added to a Canvas course which allows nbgrader assignments, submissions and grades to be uploaded from datahub.ucsd.edu to the course.  This removes the need to upload a spreadsheet of grades.
 
-# Setup and Configuring the Tool 
+# Setup and Configuring the Tool (starting with the Spring 2022 term)
 
-## Course Setup (starting with the Spring 2022 term)
-In order for the LTI tool to "see" Canvas assignments, they must be put into the default "Assignments" group on the "Assignments" page of your course. Assignments in any other group, such as "Discussions" will be ignored.
+## Note Regarding Course Assignments
+
+In order for the LTI tool below to "see" Canvas assignments, they must be put into the default "Assignments" group on the "Assignments" page of your course. Assignments in any other group, such as "Discussions" will be ignored.
 
 ## Adding the LTI Tool to Your Course
 

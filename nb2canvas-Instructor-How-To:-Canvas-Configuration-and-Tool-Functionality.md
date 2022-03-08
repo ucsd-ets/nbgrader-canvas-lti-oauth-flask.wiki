@@ -33,7 +33,7 @@ Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window
 
 Click "Authorize".  You should now see the "Canvas - nbgrader" user interface:
 
-![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/LTI.png)
+![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/LTI.PNG)
 
 Please see the instructions in the next section on how to use the tool.
 

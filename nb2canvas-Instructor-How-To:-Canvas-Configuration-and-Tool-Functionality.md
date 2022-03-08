@@ -23,7 +23,7 @@ Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window
 
 ![Sample Canvas LTI Authorization Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/Canvas%20LTI%20Authorization.png)
 
-Below this, click "Authorize".  You should now see the "Canvas - nbgrader" user interface:
+Below this, click "Authorize".  You should now see the "Canvas - Nbgrader" user interface:
 
 ![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/LTI.PNG)
 
@@ -35,7 +35,7 @@ Please see the instructions in the next section on how to use the tool.
 
 _In order for the nb2canvas LTI tool to "see" Canvas assignments, they must be put into the default "Assignments" group on the "Assignments" page of your course. Assignments in any other group, such as "Discussions" will be ignored._
 
-_Avoid having multiple Canvas assignments with the same name. Both will be listed and there is no built in way to differentiate them. _
+_Avoid having multiple Canvas assignments with the same name. Both will be listed and there is no built in way to differentiate them._
 
 ## nb2canvas: Canvas Assignment Column Dropdown 
 
@@ -66,3 +66,5 @@ _Avoid having multiple Canvas assignments with the same name. Both will be liste
     * If you update the feedback on NbGrader you will have to re-upload the assignment with this LTI to update the comments in Canvas.
     * Re-uploading will remove old feedback comment, but other comments should remain untouched.
 * Feedback will be shown to the student as a downloadable attachment in the comment section for the submission.
+
+If you have any questions or problems, please email canvas@ucsd.edu to create a support ticket.

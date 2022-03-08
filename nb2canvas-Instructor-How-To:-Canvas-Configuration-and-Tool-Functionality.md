@@ -19,7 +19,7 @@ Keep the tool as unpublished.
 
 Now the LTI tool is available as an external tool link within this module.  
 
-Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window" button.  Click that button, and the first time you should see an Authorization page containing the content below (the name may be slightly different):
+Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window" button.  Click that button, and the first time you should see an Authorization page containing the content below (the "nb2canvas" name may be slightly different):
 
 ![Sample Canvas LTI Authorization Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/Canvas%20LTI%20Authorization.png)
 

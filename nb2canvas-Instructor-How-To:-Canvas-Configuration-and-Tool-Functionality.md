@@ -13,13 +13,13 @@ In order for the LTI tool below to "see" Canvas assignments, they must be put in
 
 Go to (or create) a module in your course and click the "+" button:
 
-![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Module%20Bar.png)
+![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/Module%20Bar.png)
 
 In the popup, select "External Tool" from the dropdown and enter the information shown below 
 
 (TODO: remove non-nb2canvas.ucsd.edu entries and add update screen shot)
 
-![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/Setup%20LTI.png)
+![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/Setup%20LTI.png)
 
 Keep the tool as unpublished.(TODO: tell instructor not to publish?)
 
@@ -33,7 +33,7 @@ Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window
 
 Click "Authorize".  You should now see the "Canvas - nbgrader" user interface:
 
-![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/jdkindley/test/wiki-files/LTI.png)
+![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/LTI.png)
 
 Please see the instructions in the next section on how to use the tool.
 

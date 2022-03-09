@@ -11,13 +11,11 @@ Go to (or create) a module in your course and click the "+" button:
 
 ![Click + on top bar of module.](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/Module%20Bar.png)
 
-In the popup, select "External Tool" from the dropdown and enter the information shown below 
+In the popup, select "External Tool" from the dropdown and select "nb2canvas.ucsd.edu". Make sure to check the "Load in a new tab" checkbox.
 
 ![Select "External Tool", "nb2canvas.ucsd.edu", and "Load in new tab"](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/Setup%20LTI.png)
 
-Keep the tool as unpublished.
-
-Now the LTI tool is available as an external tool link within this module.  
+Keep the tool as unpublished so that only you can access it. Now the LTI tool is available as an external tool link within this module! 
 
 Click on the link, and you should see a "Load nb2canvas.ucsd.edu in a new window" button.  Click that button, and the first time you should see an Authorization page containing the content below (the "nb2canvas" name may be slightly different):
 
@@ -27,9 +25,11 @@ Below this, click "Authorize".  You should now see the "Canvas - Nbgrader" user 
 
 ![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/LTI.PNG)
 
-Please see the instructions in the next section on how to use the tool.
-
 # Using the nb2canvas LTI tool
+
+## Overview
+
+There will be a row for each NBGrader assignment for your course, and once you either select a corresponding pre-existing Canvas assignment or create one (more below), you can click "Upload Grades" and after a few minutes, you will see the grades recorded in the Canvas assignment.
 
 ## Guidelines Regarding Course Assignments in Canvas
 

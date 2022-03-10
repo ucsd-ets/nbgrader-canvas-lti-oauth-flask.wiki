@@ -37,10 +37,13 @@ _In order for the nb2canvas LTI tool to "see" Canvas assignments, they must be p
 
 _Avoid having multiple Canvas assignments with the same name. Both will be listed and there is no built in way to differentiate them._
 
+_The LTI uses information from the courses Nbgrader data, and while only the course's designated grader account can access formgrader in DataHub, any teacher or TA with access to the LTI module can use the tool._
+
 ## nb2canvas: Canvas Assignment Column Dropdown 
 
 * The default selection `Create Canvas Assignment` will create a new assignment in Canvas with the name of the Nbgrader assignment.
     * The max grade will be transferred from Nbgrader to the new assignment in Canvas.
+    * If you choose to create the assignment in Canvas instead of Nb2canvas, make sure to create the assignment as a "no submission" type assignment.
 * You can choose to upload an Nbgrader assignment to another Canvas assignment in the dropdown.
     * The Canvas assignment's max score will not be changed by the upload.
 * If there is already a canvas assignment in the class that shares their name with an Nbgrader assignment, it will automatically be selected. You can still choose to upload to a different assignment.

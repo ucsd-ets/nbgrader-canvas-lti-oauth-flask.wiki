@@ -26,7 +26,7 @@ Below this, click "Authorize".  You should now see the "Canvas - Nbgrader" user 
 ![Example Class Page](https://github.com/ucsd-ets/nbgrader-canvas-lti-oauth-flask/blob/master/wiki-files/LTI.PNG)
 
 # Using the nb2canvas LTI tool
- 
-https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0033830
+
+Please see the instructions at: https://support.ucsd.edu/services?id=kb_article_view&sysparm_article=KB0033830
 
 If you have any questions or problems, please email canvas@ucsd.edu to create a support ticket.

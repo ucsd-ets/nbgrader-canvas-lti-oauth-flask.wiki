@@ -48,4 +48,5 @@ Note that `docker-compose up` runs the CMD statement in Dockerfile: start-flask.
 
 # Installing into production cluster
 
-(TODO)
+You can deploy onto the production cluster through helm:
+`sudo helm install -f values.yaml nb2canvas-chart ./`, where you fill in values.yaml with your own information. Once all pods are running, you should be good to go!
